@@ -1,15 +1,18 @@
-shoe = int(input("enter the price of the shoe:"))
-clothes = int(input("enter the price of the clothes:"))
-smart_phone = int(input("enter the pricce of the smart_phone:"))
-smart_watch = int(input("enter the price of the smart_watch:"))
-bluetooth_speaker= int(input("enter the price of the bluetooth_speaker:"))
+print("Shopping Bill")
 
-total_amount = shoe + clothes + smart_phone + smart_watch + bluetooth_speaker
+shoes = float(input("Enter shoes price: "))
+clothes = float(input("Enter clothes price: "))
+smartphone = float(input("Enter smartphone price: "))
+smartwatch = float(input("Enter smartwatch price: "))
+speaker = float(input("Enter Bluetooth speaker price: "))
 
-print("SHOE:",shoe)
-print("CLOTHES:",clothes)
-print("SMART_WATCH:",smart_watch)
-print("SMART_PHONE:",smart_phone)
-print("BLUETOOTH_SPEAKER:",bluetooth_speaker)
-print("TOTAL AMOUNT:",total_amount)
+total = shoes + clothes + smartphone + smartwatch + speaker
 
+print("\n----- Shopping Bill -----")
+print("Shoes:", shoes)
+print("Clothes:", clothes)
+print("Smartphone:", smartphone)
+print("Smartwatch:", smartwatch)
+print("Bluetooth Speaker:", speaker)
+
+print("Total Amount:", total)
